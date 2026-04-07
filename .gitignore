@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.session
+*.session-journal
+agents/*/session.env
+agents/*/history.json
+multi_agent.log
+*.log
+.DS_Store

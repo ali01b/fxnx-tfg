@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/user/Desktop/bluedot-admin/src/components/dashboard/**)",
+      "Read(//c/Users/user/Desktop/bluedot-admin/src/app/dashboard/**)",
+      "Read(//c/Users/user/Desktop/bluedot-admin/src/app/**)",
+      "Read(//c/Users/user/Desktop/bluedot-admin/**)",
+      "Bash(find C:/Users/user/Desktop/fxnx-tfg/fxnx/src -name *middleware* -o -name *hook*)",
+      "Bash(wc:*)"
+    ]
+  }
+}
